@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>唸唸小書店：和 Milo 一起大聲唸英文繪本</title>
+<meta name="description" content="給 3 到 8 歲孩子的 iPad 英文繪本 App。小怪獸 Milo 帶著孩子一起讀，一起開口唸，孩子的聲音只留在平板上">
+<link rel="canonical" href="https://milo.happypoopyland.com/">
+<meta property="og:type" content="website"><meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="唸唸小書店：和 Milo 一起大聲唸英文繪本"><meta property="og:description" content="給 3 到 8 歲孩子的 iPad 英文繪本 App。小怪獸 Milo 帶著孩子一起讀，一起開口唸，孩子的聲音只留在平板上">
+<meta property="og:url" content="https://milo.happypoopyland.com/"><meta property="og:image" content="https://milo.happypoopyland.com/img/share.jpg">
+<link rel="icon" href="img/icon-48.png"><link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<style>@font-face{font-family:Huninn;src:url(fonts/huninn.woff2) format("woff2");font-display:swap}</style>
+</head>
+<body>
+<div class="loading" hidden><img src="img/logo.webp" width="520" height="290" alt="唸唸小書店載入中"></div><script>document.querySelector(".loading").hidden=false</script>
+<a class="skip" href="#main">跳到內容</a>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="img/logo.webp" width="520" height="290" alt="唸唸小書店"></a><nav aria-label="主選單"><a href="#read">怎麼陪讀</a><a href="#books">書單</a><a href="#parents">給家長</a><a href="#price">訂閱</a><a href="#faq">常見問題</a></nav><button class="sound" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="waves" d="M16 9q2 3 0 6M18.5 6.5q4 5.5 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="cross" d="M16 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>聲音開</span></button></div></header>
+<main id="main">
+<section id="top" data-at="door">
+<div class="scene" id="scene">
+<div class="street">
+<img class="pic" src="img/app/street.webp" srcset="img/app/street-s.webp 1584w, img/app/street.webp 3168w" sizes="(min-width:900px) 200vw, 290vw" width="3168" height="1344" alt="石板路上的唸唸小書店，窗裡亮著燈" fetchpriority="high">
+<img class="doorway" src="img/app/doorway.webp" width="480" height="740" alt="">
+<img class="door" src="img/app/door.webp" width="420" height="745" alt="">
+<button class="go" type="button" data-enter aria-label="推開門，走進書店"></button>
+<button class="char milo-out" type="button" data-char="milo" aria-label="跟 Milo 揮揮手"><img src="img/app/milo-wave-r2.webp" width="480" height="474" alt=""></button>
+</div>
+<button class="char lily-out" type="button" data-char="lily" aria-label="跟 Lily 打招呼"><img src="img/app/lily-wave.webp" width="560" height="1355" alt=""></button>
+<div class="shop"><div class="room">
+<img class="pic" src="img/app/shop.webp" width="1920" height="1072" alt="書店裡面：滿牆的書、放著繪本的小桌子和蓋章的櫃台" loading="lazy">
+<button class="spot at-shelf" type="button" data-open="shelf"><span class="board">書架</span></button>
+<button class="spot at-counter" type="button" data-open="counter"><span class="board">蓋章櫃台</span></button>
+<button class="char lily-in" type="button" data-char="lily" aria-label="聽 Lily 打招呼"></button>
+<button class="char milo-in" type="button" data-char="sit" data-open="milo" aria-label="聽 Milo 說話"></button>
+</div></div>
+<p class="say" aria-live="polite" hidden></p>
+</div>
+<div class="papers">
+<button class="paper" type="button" data-leave><img src="img/app/home.webp" width="260" height="248" alt=""><span>回到門口</span></button>
+<button class="paper" type="button" data-open="parents"><img src="img/app/parents-icon.webp" width="260" height="207" alt=""><span>給家長</span></button>
+</div>
+<div class="side">
+<div class="card ink" data-card="door"><h1><span>和 Milo 一起，</span><span>大聲唸英文繪本</span></h1><p>小怪獸 Milo 帶著孩子一起讀，一起開口唸</p><button class="push" type="button" data-enter>推門進書店</button><p class="soon"><b>即將在 App Store 推出</b>3 到 8 歲，iPad 專用</p></div>
+<div class="card ink" data-card="room" hidden><h2>歡迎光臨</h2><p>店裡的東西都可以點點看，畫面可以左右滑</p></div>
+<div class="card ink" data-card="shelf" hidden tabindex="-1"><h2>店裡的 8 本繪本</h2><p>點一本，聽 Milo 介紹這本書</p><div class="mini">
+<button class="cover" type="button" data-book="a-beautiful-day" aria-label="聽 Milo 介紹 A Beautiful Day"><img src="img/book-a-beautiful-day.webp" width="480" height="480" alt="" loading="lazy"></button>
+<button class="cover" type="button" data-book="fifi-and-teddy" aria-label="聽 Milo 介紹 Fifi and Teddy"><img src="img/book-fifi-and-teddy.webp" width="480" height="480" alt="" loading="lazy"></button>
+<button class="cover" type="button" data-book="a-house-for-mouse" aria-label="聽 Milo 介紹 A House for Mouse"><img src="img/book-a-house-for-mouse.webp" width="480" height="480" alt="" loading="lazy"></button>
+<button class="cover" type="button" data-book="sleepy-mr-sloth" aria-label="聽 Milo 介紹 Sleepy Mr Sloth"><img src="img/book-sleepy-mr-sloth.webp" width="480" height="480" alt="" loading="lazy"></button>
+<button class="cover" type="button" data-book="can-we-eat-a-rainbow" aria-label="聽 Milo 介紹 Can We Eat a Rainbow?"><img src="img/book-can-we-eat-a-rainbow.webp" width="480" height="480" alt="" loading="lazy"></button>
+<button class="cover" type="button" data-book="who-ate-my-hat" aria-label="聽 Milo 介紹 Who Ate My Hat?"><img src="img/book-who-ate-my-hat.webp" width="480" height="480" alt="" loading="lazy"></button>
+<button class="cover" type="button" data-book="the-box" aria-label="聽 Milo 介紹 The Box"><img src="img/book-the-box.webp" width="480" height="480" alt="" loading="lazy"></button>
+<button class="cover" type="button" data-book="come-back-cat" aria-label="聽 Milo 介紹 Come back, cat!"><img src="img/book-come-back-cat.webp" width="480" height="480" alt="" loading="lazy"></button>
+</div><a class="more" href="#books">看書單和作者</a></div>
+<div class="card ink" data-card="milo" hidden tabindex="-1"><h2>我是 Milo</h2><p>有點害羞的小怪獸，整天待在書店裡看書。他會一句一句陪孩子讀，也會聽孩子唸</p><a class="more" href="#read">看 Milo 怎麼陪讀</a></div>
+<div class="card ink" data-card="counter" hidden tabindex="-1"><h2>讀完來蓋章</h2><p>Lily 姊姊會問三個跟故事有關的問題，答對就蓋星星章，可以換更多新書。您也蓋蓋看</p><div class="stamps"><button type="button" aria-label="蓋第 1 個章" aria-pressed="false"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></button><button type="button" aria-label="蓋第 2 個章" aria-pressed="false"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></button><button type="button" aria-label="蓋第 3 個章" aria-pressed="false"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></button><button type="button" aria-label="蓋第 4 個章" aria-pressed="false"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></button><button type="button" aria-label="蓋第 5 個章" aria-pressed="false"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></button></div><a class="more" href="#read">看讀完一本書的過程</a></div>
+<div class="card ink" data-card="parents" hidden tabindex="-1"><h2>給家長</h2><ul><li>聲音留在平板上</li><li>沒有廣告，沒有追蹤</li><li>玩一段，休息一下</li><li>設定都在家長專區</li></ul><a class="more" href="#parents">您可以放心的事</a><a class="more" href="#price">看訂閱費用</a></div>
+</div>
+</section>
+
+<p class="say low" aria-live="polite" hidden></p>
+
+<section class="wrap who" aria-label="認識 Milo 和 Lily">
+<div><button class="char who-milo" type="button" data-char="sit" data-say="milo" aria-label="聽 Milo 說話"><img src="img/app/milo-sit-look.webp" width="420" height="557" alt="坐著讀繪本、看著您的 Milo"></button><div><h2>Milo</h2><p>有點害羞的小怪獸，整天待在書店裡看書，最喜歡有人陪他一起唸</p></div></div>
+<div><button class="char who-lily" type="button" data-char="lily" data-say="hello,welcome" aria-label="聽 Lily 說話"><img src="img/app/lily-wave.webp" width="560" height="1355" alt="揮手的書店老闆 Lily"></button><div><h2>Lily 姊姊</h2><p>書店老闆，孩子讀完一本書，就到櫃台找她聊聊故事、蓋章</p></div></div>
+</section>
+
+<section id="read" class="tour read"><div class="stage"><div class="wrap">
+<h2><span>一本書，</span><span>這樣陪孩子讀</span></h2>
+<ol class="steps" tabindex="0" aria-label="五個步驟">
+<li class=on><figure class="pad"><img src="img/step-1-shelf.webp" width="1280" height="890" alt="從自己的書架挑一本書" loading="lazy"></figure><div class="txt"><h3><b>1</b>挑一本想看的書</h3><p>孩子有自己的書架，讀繪本蒐集星星，就能換更多新書</p></div></li>
+<li><figure class="pad"><img src="img/step-2-read.webp" width="1280" height="890" alt="Milo 指著繪本 The Box 圖上的火箭" loading="lazy"></figure><div class="txt"><h3><b>2</b>和 Milo 一起讀繪本</h3><p>Milo 陪孩子一句一句讀，也會指著圖，帶孩子看到故事的重點</p></div></li>
+<li><figure class="pad"><img src="img/step-3-child-reads.webp" width="1280" height="890" alt="Milo 把手放在耳邊，聽孩子唸紅色的字 fruit" loading="lazy"></figure><div class="txt"><h3><b>3</b>換孩子唸</h3><p>紅色的字就是輪到孩子唸的地方，可以依照孩子的英文程度，選擇唸一個字、一句，或是一整頁<br>Milo 會聽孩子唸得對不對，唸錯了就再帶他唸一次</p></div></li>
+<li><figure class="pad"><img src="img/step-4-word-card.webp" width="1280" height="890" alt="單字卡 rocket，Milo 等孩子跟著唸" loading="lazy"></figure><div class="txt"><h3><b>4</b>和 Milo 一起複習，把單字記起來</h3><p>每張單字卡都是書裡出現過的圖，Milo 先唸，孩子再跟著唸，讀過的字更容易記住</p></div></li>
+<li><figure class="pad"><img src="img/step-5-lily.webp" width="1280" height="890" alt="Lily 在櫃台問問題，旁邊是集點卡和三張圖片" loading="lazy"></figure><div class="txt"><h3><b>5</b>到櫃台找 Lily 姊姊</h3><p>Lily 姊姊會問三個跟故事有關的問題，引導孩子開口說出單字，答對可以蓋章、換新書</p></div></li>
+</ol>
+</div></div></section>
+
+<section id="books" class="wrap books">
+<div class="intro"><div><h2><span>真人創作的繪本，</span><span>不是 AI 生成的讀物</span></h2>
+<p>這 8 本英文繪本都來自非營利出版組織 Book Dash，由真正的作家和插畫家創作，並開放授權使用。每一本都有 Milo 陪讀、中文說明、單字卡和 Lily 的問題。點封面，聽 Milo 介紹這本書</p></div><button class="char books-milo" type="button" data-char="sit" data-say="milo" aria-label="聽 Milo 說話"><img src="img/app/milo-sit-look.webp" width="420" height="557" alt="坐著看書的 Milo"></button></div>
+<div class="shelf">
+<figure><button class="cover" type="button" data-book="a-beautiful-day" aria-label="聽 Milo 介紹 A Beautiful Day"><img src="img/book-a-beautiful-day.webp" width="480" height="480" alt="A Beautiful Day 封面" loading="lazy"></button><figcaption><strong lang="en">A Beautiful Day</strong>文 Elana Bregin<br>圖 Lindy Pelzl</figcaption></figure>
+<figure><button class="cover" type="button" data-book="fifi-and-teddy" aria-label="聽 Milo 介紹 Fifi and Teddy"><img src="img/book-fifi-and-teddy.webp" width="480" height="480" alt="Fifi and Teddy 封面" loading="lazy"></button><figcaption><strong lang="en">Fifi and Teddy</strong>文 Tshepo Letsapa<br>圖 Alison de Villiers</figcaption></figure>
+<figure><button class="cover" type="button" data-book="a-house-for-mouse" aria-label="聽 Milo 介紹 A House for Mouse"><img src="img/book-a-house-for-mouse.webp" width="480" height="480" alt="A House for Mouse 封面" loading="lazy"></button><figcaption><strong lang="en">A House for Mouse</strong>文 Michele Fry<br>圖 Amy Uzzell</figcaption></figure>
+<figure><button class="cover" type="button" data-book="sleepy-mr-sloth" aria-label="聽 Milo 介紹 Sleepy Mr Sloth"><img src="img/book-sleepy-mr-sloth.webp" width="480" height="480" alt="Sleepy Mr Sloth 封面" loading="lazy"></button><figcaption><strong lang="en">Sleepy Mr Sloth</strong>文 Paul Kennedy<br>圖 Graham Paterson</figcaption></figure>
+<figure><button class="cover" type="button" data-book="can-we-eat-a-rainbow" aria-label="聽 Milo 介紹 Can We Eat a Rainbow?"><img src="img/book-can-we-eat-a-rainbow.webp" width="480" height="480" alt="Can We Eat a Rainbow? 封面" loading="lazy"></button><figcaption><strong lang="en">Can We Eat a Rainbow?</strong>文 Marion Drew<br>圖 Kelly Brown</figcaption></figure>
+<figure><button class="cover" type="button" data-book="who-ate-my-hat" aria-label="聽 Milo 介紹 Who Ate My Hat?"><img src="img/book-who-ate-my-hat.webp" width="480" height="480" alt="Who Ate My Hat? 封面" loading="lazy"></button><figcaption><strong lang="en">Who Ate My Hat?</strong>文 Griffin Shea<br>圖 El Marto</figcaption></figure>
+<figure><button class="cover" type="button" data-book="the-box" aria-label="聽 Milo 介紹 The Box"><img src="img/book-the-box.webp" width="480" height="480" alt="The Box 封面" loading="lazy"></button><figcaption><strong lang="en">The Box</strong>文 Tania Kliphuis<br>圖 Nicola Anne Smith</figcaption></figure>
+<figure><button class="cover" type="button" data-book="come-back-cat" aria-label="聽 Milo 介紹 Come back, cat!"><img src="img/book-come-back-cat.webp" width="480" height="480" alt="Come back, cat! 封面" loading="lazy"></button><figcaption><strong lang="en">Come back, cat!</strong>文 Nicola Rijsdijk<br>圖 Karen Lilje</figcaption></figure>
+</div>
+<div class="source"><a href="https://www.bookdash.org"><img src="img/book-dash.webp" width="300" height="150" alt="Book Dash 網站" loading="lazy"></a><p>書封和畫面中的繪本由 Book Dash 出版，依 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授權使用。我們加上了朗讀、中文說明、跟讀與問答，並重新排版文字，英文原文沒有修改。完整名單請看<a href="credits.html">出處與授權</a></p></div>
+</section>
+
+<section id="parents" class="tour parents"><div class="stage"><div class="wrap">
+<h2><span>給家長：</span><span>您可以放心的事</span></h2>
+<p class="lead">這裡不是補習班，沒有考試，也不打分數，只是一間陪孩子看書的小書店</p>
+<ul class="steps" tabindex="0" aria-label="四件放心的事">
+<li class=on><figure class="pad"><img src="img/safe-1-voice.webp" width="1280" height="890" alt="Milo 把手放在耳邊，聽孩子唸 Andi is bored" loading="lazy"></figure><div class="txt"><h3>聲音留在平板上</h3><p>孩子唸的每一句都在 iPad 上聽、在 iPad 上判斷，不錄音，不上傳</p></div></li>
+<li><figure class="pad"><img src="img/safe-2-no-ads.webp" width="1280" height="890" alt="書店裡只有看書的 Milo、老闆 Lily 和滿牆的書" loading="lazy"></figure><div class="txt"><h3>沒有廣告，沒有追蹤</h3><p>孩子只會看到書、Milo 和 Lily，不會跳出別的東西</p></div></li>
+<li><figure class="pad"><img src="img/safe-3-rest.webp" width="1280" height="890" alt="休息時間，Milo 抱著墊子睡著了，Lily 比出小聲的手勢" loading="lazy"></figure><div class="txt"><h3>玩一段，休息一下</h3><p>每次玩 15、20 或 30 分鐘由您決定，時間到了 Milo 會去睡覺，Lily 也會請孩子休息</p></div></li>
+<li><figure class="pad"><img src="img/parents.webp" width="1280" height="890" alt="家長專區的設定：頭像、英文程度、中文輔助、語速、每次玩多久和休息多久" loading="lazy"></figure><div class="txt"><h3>設定都在家長專區</h3><p>您可以調整英文程度、中文多寡和語速，也看得到孩子讀了哪些書、學到哪些新單字</p></div></li>
+</ul>
+</div></div></section>
+
+<section id="price" class="wrap money">
+<h2>先免費試用 7 天</h2>
+<p>看家裡有幾位小朋友，每位都有自己的書架、星星和設定</p>
+<ul class="cards">
+<li class="ink"><div><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></div>1 位小朋友<span class="price">NT$149<small>／月</small></span></li>
+<li class="ink"><div><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></div>2 位小朋友<span class="price">NT$249<small>／月</small></span></li>
+<li class="ink"><div><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></div>3 位小朋友<span class="price">NT$329<small>／月</small></span></li>
+<li class="ink"><div><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"><img src="img/stamp.webp" width="100" height="100" alt="" loading="lazy"></div>4 位小朋友<span class="price">NT$399<small>／月</small></span></li>
+</ul>
+<p class="fine">第一次訂閱可以免費試用 7 天，試用結束 24 小時前取消就不收費，之後每月自動續訂，隨時可以在 Apple 帳號裡取消</p>
+</section>
+
+<section id="faq" class="wrap faq">
+<h2>常見問題</h2>
+<div class="qa ink">
+<details open><summary>我英文不好，也可以陪孩子用嗎？</summary><p>可以，英文由 Milo 來唸，中文說明要多要少由您決定，共五級，從全英文到每一句都解釋</p></details>
+<details open><summary>孩子唸錯了會怎麼樣？</summary><p>Milo 會再唸一次給他聽，再請他試一次，還是唸不出來也沒關係，故事會繼續</p></details>
+<details open><summary>孩子的聲音與個人資訊會外流嗎？</summary><p>我們非常重視您與孩子的隱私，孩子的聲音只在您自己的 iPad 上辨識，不錄音也不上傳，我們和任何第三方都拿不到。帳號存的是您的 email，和孩子的暱稱、頭像、設定與閱讀進度，用來登入和保存紀錄</p></details>
+<details open><summary>手機或 Android 平板可以用嗎？</summary><p>考慮到繪本的呈現與最佳閱讀體驗，目前僅提供 iPad 版本</p></details>
+<details open><summary>沒有網路可以用嗎？</summary><p>本 App 需要連網來確認訂閱資訊，Wi-Fi 或手機網路都可以</p></details>
+<details open><summary>Milo 和 Lily 是真人的聲音嗎？</summary><p>Milo 與 Lily 是 AI 合成的聲音，每一句都事先寫好、錄好，不會臨時亂說話</p></details>
+</div>
+</section>
+
+</main>
+<footer><div class="wrap"><img src="img/logo.webp" width="520" height="290" alt="唸唸小書店 Read Aloud with Milo" loading="lazy"><div><nav aria-label="頁尾選單"><a href="privacy.html">隱私權政策</a><a href="terms.html">使用條款</a><a href="support.html">支援</a><a href="credits.html">出處與授權</a></nav><p>有問題寫信給我們 <a href="mailto:hello@happypoopyland.com">hello@happypoopyland.com</a><br>© 2027 唸唸小書店</p></div></div></footer>
+<script src="lines.js"></script><script src="site.js"></script>
+</body>
+</html>
